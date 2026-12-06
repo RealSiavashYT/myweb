@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 420" role="img" aria-labelledby="title">
+  <title id="title">Minimal yellow crown</title>
+  <path
+    d="M56 286
+       V96 H104 V150 H144 V190
+       H194 V110 H224 V34 H288 V110 H318 V190
+       H368 V150 H408 V96 H456 V286
+       H284 V252 H228 V286 Z"
+    fill="#FFC400"
+  />
+  <rect x="56" y="332" width="400" height="40" fill="#FFC400"/>
+</svg>
