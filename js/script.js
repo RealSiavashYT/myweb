@@ -62,8 +62,8 @@ if (chicken && chickenImage && canUseCompanion) {
             chicken.classList.toggle("walking", isMoving);
         }
 
-        const direction = facingRight ? 1 : -1;
-
+        const direction = facingRight ? -1 : 1;
+        
         chicken.style.transform =
             `translate3d(${chickenX}px, ${chickenY}px, 0)
              translate(-50%, -50%)
@@ -122,3 +122,13 @@ if (chicken && chickenImage && canUseCompanion) {
         }
     });
 }
+document.addEventListener("DOMContentLoaded", () => {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    if (!menuToggle || !navLinks) return;
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+    });
+});
