@@ -180,7 +180,6 @@ a {
 }
 
 .hero-content {
-  /* width: 50%; */
   z-index: 2;
   margin-left: 150px;
   margin-bottom: 150px;
@@ -206,8 +205,18 @@ a {
   object-position: bottom;
   filter: drop-shadow(0 0 20px rgba(255, 204, 0, 0.25));
   border-bottom: 3px solid #ffcc00;
+  animation: floating 3s ease-in-out infinite;
 }
+@keyframes floating {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
 
+  50% {
+    transform: translateY(-5px);
+  }
+}
 .character-bg {
   filter: drop-shadow(0 0 25px #ffcc00);
   z-index: 1;
@@ -250,7 +259,7 @@ a {
 
 .hero-description {
   color: #a3a3a3;
-  font-size: clamp(15px, 4vw, 18px);
+  font-size: clamp(5px, 4vw, 18px);
   margin-top: 25px;
   font-family: Poppins;
 }
@@ -451,7 +460,7 @@ a {
 
 .custom-chicken {
   position: fixed;
-  top: 0;
+  top: -2%;
   left: 0;
   width: 40px;
   height: 40px;
@@ -662,24 +671,15 @@ a {
 
 /* Desktop */
 @media (max-width: 1535px) {
-  .header {
-    width: 100%;
-  }
-  .navbar {
-    width: 100%;
-  }
-  .hero {
-    width: 100%;
-  }
   .hero-character {
     height: 70%;
     width: 50%;
-    margin-right: 20px;
+    margin-right: -4%;
   }
   .hero-content {
     height: auto;
     width: 50%;
-    margin-left: 20px;
+    margin-left: 4%;
   }
   .pixel-background {
     width: 100%;
@@ -695,27 +695,21 @@ a {
 
 /* Laptop */
 @media (max-width: 1279px) {
-  .header {
-    width: 100%;
-  }
   .language-switch {
     margin-right: 20px;
   }
   .nav-links {
     margin-right: 75px;
   }
-  .hero {
-    width: 100%;
-  }
   .hero-content {
     height: auto;
     width: 50%;
-    margin-left: 5px;
+    margin-left: 1%;
   }
   .hero-character {
-    width: 50%;
-    height: 500px;
-    margin-right: 5px;
+    width: 45%;
+    height: 66%;
+    margin-right: 1%;
   }
   .pixel-background {
     width: 100%;
@@ -737,22 +731,47 @@ a {
   .language-switch {
     margin-right: 25px;
   }
-  .hero {
-    width: 100%;
-    height: 100%;
-  }
   .hero-content {
-    width: 80%;
+    width: 100%;
     height: 50%;
     margin-left: 100px;
-    margin-top: -500px;
+    margin-top: -250px;
+  }
+  .code-icon {
+    font-size: 28px;
+  }
+  .hero-content h1 {
+    font-size: 25px;
+  }
+  .hero-content h1 span {
+    font-size: 28px;
+  }
+  .hero-content h2 {
+    font-size: 22px;
+    margin-top: -10px;
+  }
+  .hero-description {
+    font-size: 16px;
+    margin-top: -8px;
+  }
+  .social-links{
+    margin-top: 20px;
+  }
+  .social-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+  }
+  .social-icon img {
+    width: 30px;
+    height: 30px;
   }
   .hero-character {
-    width: 50%;
-    height: 50%;
+    width: 70%;
+    height: 55%;
     margin-right: auto;
-    margin-top: 390px;
-    margin-left: -578px;
+    margin-top: 380px;
+    margin-left: -646px;
   }
   .pixel-background {
     width: 100%;
@@ -771,7 +790,6 @@ a {
   .header {
     position: relative;
     z-index: 1000;
-    width: 100%;
   }
 
   .navbar {
@@ -784,7 +802,6 @@ a {
     display: flex;
     position: relative;
     z-index: 1002;
-    right: 5%;
   }
 
   .nav-links {
@@ -826,38 +843,51 @@ a {
     width: 27px;
     height: 27px;
   }
-
+  .language-switch {
+    margin-right: -5px;
+  }
   .lang-btn {
     padding: 5px 7px;
     right: 50%;
     left: 50%;
     /* font-size: 10px; */
   }
-  .hero {
-    width: 100%;
-    height: 100%;
-  }
   .hero-content {
-    width: 80%;
-    margin-left: 10px;
-    margin-top: -440px;
+    margin-left: 0px;
+    margin-top: -285px;
+  }
+  .code-icon {
+    font-size: 25px;
+  }
+  .hero-content h1 {
+    font-size: 22px;
+  }
+  .hero-content h1 span {
+    font-size: 25px;
   }
   .hero-content h2 {
+    font-size: 20px;
     margin-top: -5px;
   }
   .hero-description {
+    font-size: 15px;
     margin-top: -5px;
   }
   .social-icon {
-    width: 40px;
-    height: 40px;
+    width: 45px;
+    height: 45px;
     margin-top: -10px;
+    border-radius: 13px;
+  }
+  .social-icon img {
+    width: 25px;
+    height: 25px;
   }
   .hero-character {
-    width: 70%;
-    height: 400px;
-    margin-top: 345px;
-    margin-left: -325px;
+    width: 100%;
+    height: 50%;
+    margin-top: 106%;
+    margin-left: -100%;
   }
   .pixel-background {
     width: 100%;
