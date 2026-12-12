@@ -273,6 +273,8 @@ a {
   align-items: center;
   gap: 15px;
   margin-top: 30px;
+  margin-left: 0%;
+  width: max-content;
 }
 
 .social-icon {
@@ -293,7 +295,14 @@ a {
   filter: brightness(0) invert(1);
   transition: 0.3s ease;
 }
-
+.sl1{
+  display: flex;
+  gap: 15px;
+}
+.sl2{
+  display: flex;
+  gap: 15px;
+}
 .social-icon:hover {
   border-color: #ffcc00;
   background: #ffcc00;
@@ -303,7 +312,10 @@ a {
 .social-icon:hover img {
   filter: brightness(0);
 }
-
+::selection{
+  background-color: #ffcc00;
+  color: #080808;
+}
 /* پیکسل های بک گراند */
 .pixel-background {
   position: absolute;
@@ -703,12 +715,13 @@ a {
   .hero-content {
     height: auto;
     width: 50%;
-    margin-left: 1%;
+    margin-left: -2%;
   }
   .hero-character {
     width: 45%;
     height: 66%;
-    margin-right: 1%;
+    margin-right: -2%;
+    margin-top: -10%;
   }
   .pixel-background {
     width: 100%;
@@ -753,7 +766,7 @@ a {
     font-size: 16px;
     margin-top: -8px;
   }
-  .social-links{
+  .social-links {
     margin-top: 20px;
   }
   .social-icon {
@@ -872,6 +885,9 @@ a {
     font-size: 15px;
     margin-top: -5px;
   }
+  .social-links{
+    margin-left: -1%;
+  }
   .social-icon {
     width: 45px;
     height: 45px;
@@ -897,5 +913,80 @@ a {
     width: 100%;
     height: 100%;
     margin-left: -30px;
+  }
+}
+@media (max-width: 375px){
+  .hero-content{
+    margin-top: -130%;
+  }
+  .social-links{
+    display: flow;
+  }
+  .sl2{
+    margin-top: 15%;
+  }
+  .social-icon {
+    width: 45px;
+    height: 45px;
+    margin-top: -10px;
+    border-radius: 13px;
+  }
+  .social-icon img {
+    width: 25px;
+    height: 25px;
+  }
+  .hero-character{
+    margin-top: 50%;
+  }
+}
+@media (max-width: 360px){
+  .hero-content{
+    margin-top: -90%;
+  }
+  .social-links{
+    display: flex;
+  }
+  .sl2{
+    margin-top: 0%;
+  }
+  .social-icon {
+    width: 35px;
+    height: 35px;
+    margin-top: -10px;
+    border-radius: 13px;
+  }
+  .social-icon img {
+    width: 23px;
+    height: 23px;
+  }
+  .hero-character{
+    margin-top: 120%;
+  }
+}
+@media (max-width: 320px){
+  .menu-toggle{
+    margin-right: -7%;
+  }
+  .hero-content{
+    margin-top: -150%;
+  }
+  .social-links{
+    display: flow;
+  }
+  .sl2{
+    margin-top: 15%;
+  }
+  .social-icon {
+    width: 45px;
+    height: 45px;
+    margin-top: -10px;
+    border-radius: 13px;
+  }
+  .social-icon img {
+    width: 25px;
+    height: 25px;
+  }
+  .hero-character{
+    margin-top: 50%;
   }
 }
