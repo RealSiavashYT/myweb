@@ -290,8 +290,8 @@ a {
 }
 
 .social-icon img {
-  width: 23px;
-  height: 23px;
+  width: 35px;
+  height: 35px;
   filter: brightness(0) invert(1);
   transition: 0.3s ease;
 }
