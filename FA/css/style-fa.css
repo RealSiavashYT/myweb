@@ -852,24 +852,26 @@ a {
   }
   .hero-content {
     margin-right: 0px;
-    margin-top: -90%;
+    margin-top: -80%;
   }
   .code-icon {
     font-size: 25px;
   }
   .hero-content h1 {
     font-size: 28px;
+    margin-top: -10px;
   }
   .hero-content h1 span {
     font-size: 30px;
+    margin-top: 0px;
   }
   .hero-content h2 {
     font-size: 20px;
-    margin-top: -5px;
+    margin-top: -15px;
   }
   .hero-description {
     font-size: 15px;
-    margin-top: -5px;
+    margin-top: -12px;
   }
   .social-icon {
     width: 45px;
